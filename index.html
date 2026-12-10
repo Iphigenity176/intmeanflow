@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Listen to ten paired English and Mandarin samples from the IntMeanFlow few-step F5-TTS course project.">
+  <meta name="theme-color" content="#f5f8f4">
+  <title>IntMeanFlow · Audio Demos</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="samples.js"></script>
+  <script defer src="player.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="wordmark" href="#top" aria-label="IntMeanFlow home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>IntMeanFlow</a>
+      <a class="top-link" href="#samples">Audio samples</a>
+    </div>
+  </header>
+  <main id="top">
+    <div class="wrap">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="kicker">F5-TTS course project</p>
+          <h1 id="page-title">Few-step speech,<br>side by side.</h1>
+          <p class="intro">Listen to the 32-step F5-TTS baseline and the 60k IntMeanFlow student at 4, 3, and 2 steps, paired with the same speaker reference.</p>
+          <p class="credit">Xingyuan Li <span>·</span> Sun Yat-sen University</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="grid-paper"></div>
+          <div class="hero-wave" id="hero-wave"></div>
+          <span class="art-caption">32 <b>·</b> 4 <b>·</b> 3 <b>·</b> 2 NFE</span>
+        </div>
+      </section>
+      <section id="samples" aria-labelledby="sample-title">
+        <header class="section-head">
+          <div>
+            <h2 id="sample-title">Listening samples</h2>
+            <p>Five English and five Mandarin samples. NFE is the number of model evaluations during sampling.</p>
+          </div>
+          <fieldset class="languages">
+            <legend class="sr-only">Sample language</legend>
+            <label><input type="radio" name="language" value="en" checked><span>English</span></label>
+            <label><input type="radio" name="language" value="zh"><span>中文</span></label>
+          </fieldset>
+        </header>
+        <div class="sample-list" id="sample-list"></div>
+        <noscript><p>Enable JavaScript to view the samples and play the audio.</p></noscript>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap footer">
+    <p>Clips are loudness-matched for listening. The reference clip supplies the speaker prompt, and the four generated clips read the target text.</p>
+  </footer>
+</body>
+</html>
